@@ -1,0 +1,12 @@
+=== SHERMS HOSPITAL REPORT ===
+
+-- Patients (2) --
+1001,John Doe,45,Chest Pain,1,Waiting,john@example.com,555-0001,123 Main St
+1002,Jane Roe,30,Fracture,2,Waiting,jane@example.com,555-0002,456 High St
+
+-- Doctors (1) --
+123,Ahmad,Emergenecy,1,+923213372320,sheikhahmad6153@gmail.com
+
+-- Beds (2) --
+1,Cardiology,0,C101
+2,Emergency,0,E201
